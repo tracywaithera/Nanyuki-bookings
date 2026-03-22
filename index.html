@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nanyuki Bookings | Mt. Kenya Adventure Gateway</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --jungle-green: #0B3D2E;
+            --mustard-gold: #D4A017;
+            --pitch-black: #000000;
+            --soft-white: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .bg-jungle { background-color: var(--jungle-green); }
+        .text-jungle { color: var(--jungle-green); }
+        .bg-mustard { background-color: var(--mustard-gold); }
+        .text-mustard { color: var(--mustard-gold); }
+        .border-mustard { border-color: var(--mustard-gold); }
+
+        .hero-gradient {
+            background: linear-gradient(rgba(11, 61, 46, 0.85), rgba(0, 0, 0, 0.7)), 
+                        url('https://kenyapeaks.com/assets/uploads/mount-kenya-and-routes-to-mount-kenya_66f70939eec24.webp');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .package-card:hover {
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+        }
+
+        .nav-link::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: var(--mustard-gold);
+            transition: width .3s;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Presentation Style Background */
+        .identity-grid {
+            background-image: radial-gradient(#d1d5db 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        /* Trouve Logo Style */
+        .trouve-logo-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center gap-2">
+                    <div class="w-10 h-10">
+                        <svg viewBox="0 0 400 450" class="w-full h-full">
+                            <path d="M 200,110 C 120,110 55,175 55,255 C 55,310 110,380 200,440 C 290,380 345,310 345,255 C 345,175 280,110 200,110 Z" fill="#0B3D2E" />
+                            <circle cx="200" cy="255" r="115" fill="white" />
+                            <path d="M 140 300 L 180 200 L 220 260 L 260 180 L 300 300 Z" fill="black" />
+                            <rect x="100" y="320" width="200" height="40" rx="20" fill="#D4A017" />
+                        </svg>
+                    </div>
+                    <span class="font-bold text-xl tracking-tight text-jungle uppercase">NANYUKI <span class="text-mustard">BOOKINGS</span></span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8 items-center text-sm">
+                    <a href="#identity" class="nav-link font-medium">Brand Soul</a>
+                    <a href="#home" class="nav-link font-medium">Adventure</a>
+                    <a href="#packages" class="nav-link font-medium">Packages</a>
+                    <a href="#contact" class="bg-mustard text-black px-6 py-2 rounded-full font-bold hover:opacity-90 transition shadow-md">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Brand Identity Presentation Section (Top Hero) -->
+    <section id="identity" class="pt-32 pb-24 bg-white identity-grid overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-4">
+                <div>
+                    <h4 class="text-mustard font-bold text-xs tracking-widest uppercase mb-2">Visual Identity System</h4>
+                    <h2 class="text-4xl md:text-5xl font-bold text-jungle leading-tight">The Soul of <br class="hidden md:block"> Nanyuki Bookings</h2>
+                </div>
+                <div class="flex flex-col gap-2 items-end">
+                    <a href="https://trouve-ai-marketing.vercel.app/" target="_blank" class="text-left md:text-right bg-white p-4 rounded-lg shadow-sm border border-gray-100 transition-all hover:shadow-md hover:border-jungle group">
+                        <div class="flex items-center gap-3 justify-end">
+                            <div class="text-right">
+                                <p class="text-[10px] text-gray-400 font-bold uppercase tracking-widest">System Architecture:</p>
+                                <p class="text-sm font-bold text-jungle group-hover:text-mustard transition-colors">Trouve Marketing Solutions</p>
+                                <p class="text-[9px] text-gray-400 mt-1 font-semibold uppercase italic">Directed by Tracy Waithera</p>
+                            </div>
+                            <div class="w-10 h-10 bg-jungle rounded-lg flex items-center justify-center p-2 shadow-inner">
+                                <svg viewBox="0 0 100 100" class="w-full h-full text-white fill-current">
+                                    <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="2" fill="none" opacity="0.3"/>
+                                    <path d="M30 30 H70 M50 30 V75 M35 75 H65" stroke="currentColor" stroke-width="8" stroke-linecap="round" fill="none"/>
+                                    <circle cx="75" cy="75" r="15" stroke="currentColor" stroke-width="4" fill="none" />
+                                    <line x1="85" y1="85" x2="95" y2="95" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-12 items-center mb-24">
+                <!-- Left: Element Breakdown -->
+                <div class="lg:col-span-4 space-y-8">
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 shadow-sm">
+                        <h3 class="text-xs font-bold text-gray-400 uppercase mb-6 tracking-widest">Symbolism</h3>
+                        <div class="space-y-8">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm">
+                                    <svg viewBox="0 0 100 100" class="w-6 h-6">
+                                        <path d="M50 0 C22.4 0 0 22.4 0 50 C0 80 50 100 50 100 C50 100 100 80 100 50 C100 22.4 77.6 0 50 0Z" fill="var(--jungle-green)"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-jungle text-sm">The Gateway Pin</p>
+                                    <p class="text-xs text-gray-500 italic">Marker of destination & home.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm">
+                                    <svg viewBox="0 0 100 60" class="w-8 h-8">
+                                        <path d="M0 60 L40 10 L60 40 L80 20 L100 60 Z" fill="black"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-jungle text-sm">The Peaks</p>
+                                    <p class="text-xs text-gray-500 italic">Mt. Kenya's iconic silhouette.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm">
+                                    <div class="w-8 h-3 rounded-full bg-mustard"></div>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-jungle text-sm">The Booking Bar</p>
+                                    <p class="text-xs text-gray-500 italic">Call-to-action & progress.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-jungle p-6 rounded-2xl text-white">
+                        <h3 class="text-xs font-bold text-mustard uppercase mb-4 tracking-widest">Color Palette</h3>
+                        <div class="flex gap-4">
+                            <div class="text-center">
+                                <div class="w-10 h-10 rounded-full bg-mustard border-2 border-white/20 mb-2"></div>
+                                <span class="text-[10px] font-mono opacity-50">#D4A017</span>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-10 h-10 rounded-full bg-white border-2 border-white/20 mb-2"></div>
+                                <span class="text-[10px] font-mono opacity-50">#FFFFFF</span>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-10 h-10 rounded-full bg-black border-2 border-white/20 mb-2"></div>
+                                <span class="text-[10px] font-mono opacity-50">#000000</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Center: The Full Logo Reveal -->
+                <div class="lg:col-span-5 flex flex-col items-center">
+                    <div class="relative w-full aspect-square flex items-center justify-center bg-white rounded-3xl shadow-xl border border-gray-100 p-8 md:p-12">
+                        <svg viewBox="0 0 400 450" class="w-full h-auto drop-shadow-2xl">
+                            <defs>
+                                <path id="curve" d="M 80,140 A 120,120 0 0,1 320,140" />
+                            </defs>
+                            <text font-family="'Poppins', sans-serif" font-weight="700" font-size="34" fill="#0B3D2E" letter-spacing="4">
+                                <textPath xlink:href="#curve" startOffset="50%" text-anchor="middle">NANYUKI</textPath>
+                            </text>
+                            <path d="M 200,110 C 120,110 55,175 55,255 C 55,310 110,380 200,440 C 290,380 345,310 345,255 C 345,175 280,110 200,110 Z" fill="var(--jungle-green)" />
+                            <circle cx="200" cy="255" r="115" fill="white" />
+                            <g transform="translate(100, 180) scale(2)">
+                                <path d="M 0 50 L 25 15 L 40 30 L 65 10 L 85 35 L 100 50 Z" fill="black" />
+                            </g>
+                            <rect x="50" y="320" width="300" height="65" rx="32.5" fill="var(--mustard-gold)" />
+                            <text x="200" y="365" font-family="'Poppins', sans-serif" font-weight="700" font-size="34" fill="white" text-anchor="middle">BOOKINGS</text>
+                        </svg>
+                    </div>
+                    <p class="mt-8 text-center text-gray-400 text-sm font-medium tracking-widest uppercase">The Definitive Logo Mark</p>
+                </div>
+
+                <!-- Right: Brand Attributes -->
+                <div class="lg:col-span-3">
+                    <div class="border-l-4 border-mustard pl-8 py-4">
+                        <h3 class="text-jungle font-bold text-2xl mb-8 leading-tight">Identity Statement</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <h5 class="text-xs font-bold text-mustard uppercase mb-1">Adventure First</h5>
+                                <p class="text-sm text-gray-500">Rugged typography reflecting the grit of the climb.</p>
+                            </div>
+                            <div>
+                                <h5 class="text-xs font-bold text-mustard uppercase mb-1">Equatorial Roots</h5>
+                                <p class="text-sm text-gray-500">Jungle Green represents the lush base camp forests.</p>
+                            </div>
+                            <div>
+                                <h5 class="text-xs font-bold text-mustard uppercase mb-1">Seamlessness</h5>
+                                <p class="text-sm text-gray-500">The mustard bar signifies the modern, effortless booking experience.</p>
+                            </div>
+                        </div>
+                        <div class="mt-10 pt-6 border-t border-gray-100">
+                             <h5 class="text-[10px] font-bold text-jungle uppercase tracking-widest mb-2">Strategy Lead</h5>
+                             <p class="text-sm font-bold text-mustard uppercase">Tracy Waithera</p>
+                             <p class="text-[10px] text-gray-400 uppercase tracking-tighter mt-1">Marketing Consultant • Brand Strategist • AI</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logo Concepts & Professional Reviews Gallery -->
+            <div class="pt-16 border-t border-gray-100">
+                <div class="text-center mb-16">
+                    <h3 class="text-xs font-bold text-gray-400 uppercase mb-4 tracking-[0.3em]">Design Reviews & Creative Process</h3>
+                    <p class="text-gray-500 text-sm max-w-2xl mx-auto">A strategic analysis of the branding journey, featuring professional reviews on the evolution of the Nanyuki Bookings visual identity.</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-16">
+                    <!-- Concept 1 -->
+                    <div class="space-y-4">
+                        <div class="group relative overflow-hidden rounded-2xl bg-gray-100 aspect-video shadow-sm border border-gray-100">
+                            <img src="https://i.ibb.co/jZ823C9B/Gemini-Generated-Image-o96pnko96pnko96p.jpg" alt="Visual Draft A" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-700">
+                            <div class="absolute top-4 right-4 bg-jungle/90 text-[10px] text-white font-bold px-3 py-1 rounded-full uppercase">Early Phase</div>
+                        </div>
+                        <div class="px-2">
+                            <h4 class="text-xs font-bold text-jungle uppercase tracking-widest mb-2">Geometric Foundation</h4>
+                            <div class="bg-gray-50 p-4 rounded-xl border-l-2 border-mustard italic">
+                                <p class="text-[11px] text-gray-600 leading-relaxed">"Strong structural balance, but the sun motif felt a bit too generic for a technical mountain brand. We needed more 'grit'."</p>
+                                <p class="text-[9px] font-bold text-jungle mt-2 uppercase">— Strategic Review</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Concept 2 -->
+                    <div class="space-y-4">
+                        <div class="group relative overflow-hidden rounded-2xl bg-gray-100 aspect-video shadow-sm border border-gray-100">
+                            <img src="https://i.ibb.co/M3VVjtV/Gemini-Generated-Image-k8sn3xk8sn3xk8sn-1.jpg" alt="Refined Identity" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-700">
+                            <div class="absolute top-4 right-4 bg-mustard/90 text-[10px] text-black font-bold px-3 py-1 rounded-full uppercase">Iteration B</div>
+                        </div>
+                        <div class="px-2">
+                            <h4 class="text-xs font-bold text-jungle uppercase tracking-widest mb-2">The Badge Transition</h4>
+                            <div class="bg-gray-50 p-4 rounded-xl border-l-2 border-mustard italic">
+                                <p class="text-[11px] text-gray-600 leading-relaxed">"Integrating the location pin immediately solved the brand's 'where'. The addition of text on the banner improved readability significantly."</p>
+                                <p class="text-[9px] font-bold text-jungle mt-2 uppercase">— Brand Audit</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Concept 3 -->
+                    <div class="space-y-4">
+                        <div class="group relative overflow-hidden rounded-2xl bg-gray-100 aspect-video shadow-sm border border-gray-100">
+                            <img src="https://i.ibb.co/JWgL16St/a-premium-minimalist-logo-for-nanyuki-bo-Whd59-H8h-R8y6h2b9e-h-UJQ-s-DWy9vg-SS9q99-Gz-GHX5zqw.jpg" alt="Premium Minimalist" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-700">
+                            <div class="absolute top-4 right-4 bg-pitch-black/90 text-[10px] text-white font-bold px-3 py-1 rounded-full uppercase">Luxury Mark</div>
+                        </div>
+                        <div class="px-2">
+                            <h4 class="text-xs font-bold text-jungle uppercase tracking-widest mb-2">High-Altitude Luxury</h4>
+                            <div class="bg-gray-50 p-4 rounded-xl border-l-2 border-mustard italic">
+                                <p class="text-[11px] text-gray-600 leading-relaxed">"The monochrome approach here speaks to high-net-worth explorers. It strips away noise, leaving only the peak and the prestige."</p>
+                                <p class="text-[9px] font-bold text-jungle mt-2 uppercase">— Consultant Review</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Concept 4 -->
+                    <div class="space-y-4">
+                        <div class="group relative overflow-hidden rounded-2xl bg-gray-100 aspect-video shadow-sm border border-gray-100">
+                            <img src="https://i.ibb.co/8n84MMMB/a-modern-premium-travel-brand-logo-for-n-Rw-K8a-Fs-HS2uo-SVg-Ja-XHw-IQ-Cx-Ug-B7-Xo-Qp-OCx-Wu-XBCGA8w.jpg" alt="Modern Travel" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-700">
+                        </div>
+                        <div class="px-2">
+                            <h4 class="text-xs font-bold text-jungle uppercase tracking-widest mb-2">Modern Adventure</h4>
+                            <div class="bg-gray-50 p-4 rounded-xl border-l-2 border-mustard italic">
+                                <p class="text-[11px] text-gray-600 leading-relaxed">"Great balance between icon and type. This version feels accessible yet authoritative. A strong contender for global branding."</p>
+                                <p class="text-[9px] font-bold text-jungle mt-2 uppercase">— Market Positioning Review</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Concept 5 -->
+                    <div class="space-y-4">
+                        <div class="group relative overflow-hidden rounded-2xl bg-gray-100 aspect-video shadow-sm border border-gray-100">
+                            <img src="https://i.ibb.co/XZ6GBsgT/a-modern-premium-travel-brand-logo-for-n-90-UQSb-Xb-Qdy-Bcpfq-DMn-Zn-A-Cx-Ug-B7-Xo-Qp-OCx-Wu-XBCGA8w-c.jpg" alt="Premium Exploration" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-700">
+                        </div>
+                        <div class="px-2">
+                            <h4 class="text-xs font-bold text-jungle uppercase tracking-widest mb-2">The 'Summit Gold' Test</h4>
+                            <div class="bg-gray-50 p-4 rounded-xl border-l-2 border-mustard italic">
+                                <p class="text-[11px] text-gray-600 leading-relaxed">"Testing gold accents here. It successfully communicates the 'premium' service layer but needed a more saturated jungle green to pop."</p>
+                                <p class="text-[9px] font-bold text-jungle mt-2 uppercase">— Aesthetic Assessment</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Concept 6 -->
+                    <div class="space-y-4">
+                        <div class="group relative overflow-hidden rounded-2xl bg-gray-100 aspect-video shadow-sm border border-gray-100">
+                            <img src="https://i.ibb.co/VY8RMShC/a-modern-premium-travel-brand-logo-for-n-g-KOriz-QCR-qx-TFo-Bo-XHEVg-Cx-Ug-B7-Xo-Qp-OCx-Wu-XBCGA8w.jpg" alt="Alpine Identity" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-700">
+                        </div>
+                        <div class="px-2">
+                            <h4 class="text-xs font-bold text-jungle uppercase tracking-widest mb-2">Technical Precision</h4>
+                            <div class="bg-gray-50 p-4 rounded-xl border-l-2 border-mustard italic">
+                                <p class="text-[11px] text-gray-600 leading-relaxed">"The sharp angles evoke an 'Alpine' feeling. Excellent for technical gear branding, though perhaps slightly cold for a hospitality-centric service."</p>
+                                <p class="text-[9px] font-bold text-jungle mt-2 uppercase">— UX Design Critique</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Concept 7 -->
+                    <div class="space-y-4">
+                        <div class="group relative overflow-hidden rounded-2xl bg-gray-100 aspect-video shadow-sm border border-gray-100">
+                            <img src="https://i.ibb.co/20ZWTMP8/a-modern-premium-travel-brand-logo-for-n-o-DAQ-OIT2a-DSm-L3-IUi5vw-Cx-Ug-B7-Xo-Qp-OCx-Wu-XBCGA8w.jpg" alt="Iconic Peaks" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-700">
+                        </div>
+                        <div class="px-2">
+                            <h4 class="text-xs font-bold text-jungle uppercase tracking-widest mb-2">Destination Recall</h4>
+                            <div class="bg-gray-50 p-4 rounded-xl border-l-2 border-mustard italic">
+                                <p class="text-[11px] text-gray-600 leading-relaxed">"Immediately recognizable as Mt. Kenya. This concept provides the strongest destination recall for local Kenyan tourism."</p>
+                                <p class="text-[9px] font-bold text-jungle mt-2 uppercase">— Tourism Expert Review</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Concept 8 -->
+                    <div class="space-y-4">
+                        <div class="group relative overflow-hidden rounded-2xl bg-gray-100 aspect-video shadow-sm border border-gray-100">
+                            <img src="https://i.ibb.co/SXMRT3Vd/an-elegant-typography-focused-logo-featu-k-Giv-Zx-Dz-T0y-XOmmthl-Tb-QA-Zo-P0oe6b-Tumqd-K3-Fd-EFIxg-sd.jpg" alt="Elegant Typography" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-700">
+                        </div>
+                        <div class="px-2">
+                            <h4 class="text-xs font-bold text-jungle uppercase tracking-widest mb-2">Typographic Presence</h4>
+                            <div class="bg-gray-50 p-4 rounded-xl border-l-2 border-mustard italic">
+                                <p class="text-[11px] text-gray-600 leading-relaxed">"The typography is timeless. It elevates the brand from a 'service' to an 'institution'. Perfect for high-end collateral."</p>
+                                <p class="text-[9px] font-bold text-jungle mt-2 uppercase">— Strategic Lead Final Check</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Banner (Updated with new Mt. Kenya Routes Image) -->
+    <section id="home" class="hero-gradient min-h-[90vh] flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:text-left">
+            <div class="max-w-3xl">
+                <h2 class="text-mustard font-bold tracking-widest text-sm mb-4 uppercase">Summit the Highest Peak in Kenya</h2>
+                <h1 class="text-5xl md:text-7xl font-bold text-white leading-tight mb-6">
+                    Ready to Explore <br> the <span class="text-mustard">Peaks?</span>
+                </h1>
+                <p class="text-gray-200 text-lg md:text-xl mb-10 leading-relaxed drop-shadow-md">
+                    Choose your path. From Sirimon to Chogoria, we provide the expert guides and logistics to ensure your Mt. Kenya expedition is seamless.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#packages" class="bg-mustard text-black px-8 py-4 rounded-lg font-bold text-lg hover:scale-105 transition-transform shadow-lg text-center">View Expeditions</a>
+                    <a href="#contact" class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white/10 transition text-center">Inquire Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-jungle font-bold text-3xl md:text-4xl">Adventure Packages</h2>
+                <div class="w-20 h-1 bg-mustard mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="package-card bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1544933863-48016ecb3e9f?auto=format&fit=crop&q=80&w=800" class="h-56 w-full object-cover" alt="Sirimon Trek">
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl text-jungle">Sirimon Trek</h3>
+                        <p class="text-gray-500 text-sm mt-4 leading-relaxed">The most scenic non-technical route through the mountain's driest slopes.</p>
+                        <div class="mt-8 flex justify-between items-center">
+                            <span class="text-xl font-bold text-jungle">$450</span>
+                            <a href="#contact" class="text-mustard font-bold text-sm">Book Expedition →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="package-card bg-white rounded-2xl overflow-hidden shadow-sm border-2 border-mustard">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=800" class="h-56 w-full object-cover" alt="Batian Summit">
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl text-jungle">Batian Summit</h3>
+                        <p class="text-gray-500 text-sm mt-4 leading-relaxed">Technical climbing expedition for advanced mountaineers to Kenya's highest point.</p>
+                        <div class="mt-8 flex justify-between items-center">
+                            <span class="text-xl font-bold text-jungle">$850</span>
+                            <a href="#contact" class="text-mustard font-bold text-sm">Book Expedition →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="package-card bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1533240332313-0db49b459ad6?auto=format&fit=crop&q=80&w=800" class="h-56 w-full object-cover" alt="Gorges Valley">
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl text-jungle">Gorges Valley</h3>
+                        <p class="text-gray-500 text-sm mt-4 leading-relaxed">The ultimate traverse from Chogoria, featuring spectacular views of Lake Michaelson.</p>
+                        <div class="mt-8 flex justify-between items-center">
+                            <span class="text-xl font-bold text-jungle">$580</span>
+                            <a href="#contact" class="text-mustard font-bold text-sm">Book Expedition →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-pitch-black text-gray-500 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex flex-col items-center gap-6">
+                <div class="w-16 h-16 opacity-30 grayscale invert">
+                    <svg viewBox="0 0 400 450" class="w-full h-full">
+                        <path d="M 200,110 C 120,110 55,175 55,255 C 55,310 110,380 200,440 C 290,380 345,310 345,255 C 345,175 280,110 200,110 Z" fill="white" />
+                    </svg>
+                </div>
+                <h2 class="text-white text-3xl font-bold">Your Adventure Starts Here.</h2>
+                <p class="max-w-md mx-auto">Ready to climb? Contact us today to customize your itinerary and start your Mt. Kenya journey.</p>
+                <div class="flex gap-6 mt-4">
+                    <a href="#" class="bg-mustard text-black px-8 py-3 rounded-lg font-bold">Contact Basecamp</a>
+                </div>
+                
+                <div class="mt-16 pt-8 border-t border-gray-900 w-full flex flex-col md:flex-row justify-between items-center text-xs tracking-widest gap-8">
+                    <div class="flex items-center gap-2">
+                        <p>&copy; 2024 NANYUKI BOOKINGS. ALL RIGHTS RESERVED.</p>
+                    </div>
+                    
+                    <a href="https://trouve-ai-marketing.vercel.app/" target="_blank" class="flex flex-col md:flex-row items-center md:items-end gap-3 group hover:text-white transition-colors text-right">
+                        <div class="flex flex-col items-center md:items-end">
+                            <p class="text-[9px] text-gray-600 group-hover:text-gray-400 font-bold uppercase tracking-tighter">Identity & Proposal Lead</p>
+                            <p class="text-sm font-bold text-gray-400 group-hover:text-mustard uppercase">Tracy Waithera</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <div class="w-8 h-8 bg-gray-800 rounded p-1.5 group-hover:bg-jungle transition-colors">
+                                <svg viewBox="0 0 100 100" class="w-full h-full text-white fill-current">
+                                    <path d="M30 30 H70 M50 30 V75 M35 75 H65" stroke="currentColor" stroke-width="8" stroke-linecap="round" fill="none"/>
+                                    <circle cx="75" cy="75" r="15" stroke="currentColor" stroke-width="4" fill="none" />
+                                    <line x1="85" y1="85" x2="95" y2="95" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <span class="font-bold text-[10px] text-gray-600 group-hover:text-white uppercase tracking-widest">Trouve Marketing Solutions</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
